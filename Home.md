@@ -33,7 +33,7 @@ where $\alpha, \nu \in \mathbb{R}_+$.
 ```math
 \begin{cases}
 \begin{array}{rl}
-\alpha \mathbf{u}_T -2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p = \mathbf{f}, & \\ 
+\alpha \mathbf{u}_T -2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p = \mathbf{f}_T, & \\ 
 \text{div}_\Gamma \mathbf{u}_T = g, &
 \end{array}
 \end{cases} \text{ on } \Gamma
@@ -44,7 +44,7 @@ where $\alpha, \mu \in \mathbb{R}_+$.
 ```math
 \begin{cases}
 \begin{array}{rl}
-\rho \frac{\partial \mathbf{u}_T}{\partial t} - 2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p = \mathbf{f}, & \\ 
+\rho \frac{\partial \mathbf{u}_T}{\partial t} - 2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p = \mathbf{f}_T, & \\ 
 \text{div}_\Gamma \mathbf{u}_T = g, &
 \end{array}
 \end{cases} \text{ on } \Gamma
@@ -55,7 +55,7 @@ where $\rho, \mu \in \mathbb{R}_+$.
 ```math
 \begin{cases}
 \begin{array}{rl}
-\rho (\frac{\partial \mathbf{u}_T}{\partial t} + \mathbf{u}_T \cdot \nabla_\Gamma \mathbf{u}_T) - 2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p = \mathbf{f}, & \\ 
+\rho (\frac{\partial \mathbf{u}_T}{\partial t} + \mathbf{u}_T \cdot \nabla_\Gamma \mathbf{u}_T) - 2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p = \mathbf{f}_T, & \\ 
 \text{div}_\Gamma \mathbf{u}_T = g, &
 \end{array}
 \end{cases} \text{ on } \Gamma
