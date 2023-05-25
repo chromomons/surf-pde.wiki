@@ -66,7 +66,7 @@ where $\rho, \mu \in \mathbb{R}_+$.
 ```math
 \begin{cases}
 \begin{array}{rlll}
-\rho (\frac{\partial \mathbf{u}_T^e}{\partial t} + \mathbf{w}_N \cdot \nabla \mathbf{u}_T^e + w_N \mathbf{H} \mathbf{u}_T + \mathbf{u}_T \cdot \nabla_\Gamma \mathbf{u}_T) - 2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p & = & \mathbf{b}_T + 2 \mu \mathbf{P} \text{div}_\Gamma (w_N \mathbf{H}) + \frac{\rho}{2}\nabla_\Gamma w_N^2, & \text{ on } \Gamma(t) \\ 
+\rho (\frac{\partial \mathbf{u}_T}{\partial t} + \mathbf{w}_N \cdot \nabla \mathbf{u}_T^e + w_N \mathbf{H} \mathbf{u}_T + \mathbf{u}_T \cdot \nabla_\Gamma \mathbf{u}_T) - 2 \mu \mathbf{P} \text{div}_\Gamma E_s (\mathbf{u}_T) + \nabla_\Gamma p & = & \mathbf{b}_T + 2 \mu \mathbf{P} \text{div}_\Gamma (w_N \mathbf{H}) + \frac{\rho}{2}\nabla_\Gamma w_N^2, & \text{ on } \Gamma(t) \\ 
 \text{div}_\Gamma \mathbf{u}_T & = & -w_N \kappa, & \text{ on } \Gamma(t)
 \end{array}
 \end{cases}
